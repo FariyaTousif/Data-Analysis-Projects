@@ -9,7 +9,7 @@ Each project focuses on data cleaning, exploration, and insights generation thro
 ## 🧠 Tools & Environment
 - **Python** (via Google Colab)
 - **Pandas**, **NumPy**, **Matplotlib**, **Seaborn**
-- **Jupyter Notebooks / Colab Notebooks**
+- **Colab Notebooks**
 - **CSV / JSON data files**
 
 ---
