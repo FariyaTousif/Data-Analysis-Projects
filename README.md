@@ -1,3 +1,6 @@
+![ab7b8j](https://github.com/user-attachments/assets/3fb967cb-18f7-4ae3-afe3-cb94a4ed8015)
+
+
 # 📊 Data Analysis Projects
 
 Welcome to my **Data Analysis** repository!  
