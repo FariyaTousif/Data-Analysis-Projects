@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="![ab7b8j](https://github.com/user-attachments/assets/33db8124-b96f-4fdd-a6c7-cbd856a23198)" width="100%" alt="Data Analysis GIF">
+</p>
+
 ![ab7b8j](https://github.com/user-attachments/assets/3fb967cb-18f7-4ae3-afe3-cb94a4ed8015)
 
 
